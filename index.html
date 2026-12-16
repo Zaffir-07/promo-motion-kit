@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ubah satu foto produk jadi tiga video vertikal dengan pembuka berbeda.">
+  <title>Promo Motion Kit · Zaffir</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="demo-photo.js"></script>
+  <script defer src="motion.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="./" aria-label="Promo Motion Kit"><span class="mark" aria-hidden="true">✳</span> Promo Motion Kit</a>
+    <a class="header-link" href="https://www.instagram.com/zaffir.io/">@zaffir.io ↗</a>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <p class="mono eyebrow">TEMPLATE VIDEO 9:16</p>
+        <h1>1 foto produk.<br> <em>3 video iklan.</em></h1>
+      </div>
+      <div class="intro-copy">
+        <p>Pakai foto yang sama untuk ngetes tiga pembuka. Ubah teksnya, cek hasilnya, lalu unduh videonya.</p>
+        <div class="links"><a href="contoh-promo.xlsx" download>Spreadsheet Excel ↓</a><a href="contoh-promo.csv" download>CSV impor ↓</a></div>
+      </div>
+    </section>
+    <section class="studio" aria-label="Editor video promo">
+      <div class="editing">
+        <div class="steps">
+          <h2>Foto produk</h2>
+          <label class="file" for="photo"><span>Pilih foto</span><span id="filename">Kopi gula aren · contoh</span></label>
+          <input class="visually-hidden" id="photo" type="file" accept="image/png,image/jpeg,image/webp">
+        </div>
+        <div class="steps">
+          <div class="row"><h2>Tiga pembuka</h2><label class="subtle" for="csv">Impor CSV ↗</label><input class="visually-hidden" id="csv" type="file" accept=".csv,text/csv"></div>
+          <div id="tabs" class="tabs" role="group" aria-label="Pilih versi"></div>
+          <div class="field-grid">
+            <label>Produk<input id="produk" maxlength="36"></label>
+            <label>Detail<input id="detail" maxlength="36"></label>
+            <label class="wide">Headline<input id="headline" maxlength="38"></label>
+            <label class="wide">Teks pendukung<input id="pendukung" maxlength="48"></label>
+            <label>CTA<input id="cta" maxlength="28"></label>
+            <label>Gaya warna<select id="tema"><option value="harga">Karamel</option><option value="waktu">Hijau gelap</option><option value="rasa">Krim</option></select></label>
+          </div>
+        </div>
+        <div class="export-actions">
+          <button id="export-one" type="button" class="primary" disabled>Ekspor versi ini ↓</button>
+          <button id="export-all" type="button" class="secondary" disabled>Render ketiganya</button>
+          <div id="exports" class="downloads"></div>
+          <p class="status" id="status" role="status">Menyiapkan foto contoh…</p>
+        </div>
+      </div>
+      <div class="stage">
+        <canvas id="preview" width="1080" height="1920" aria-label="Pratinjau video vertikal untuk versi terpilih"></canvas>
+        <button class="play" id="replay" type="button" aria-label="Putar ulang pratinjau" disabled>↻ Putar ulang</button>
+      </div>
+    </section>
+    <section class="examples">
+      <div class="row"><h2>Tiga video contoh</h2><span class="mono">1080 × 1920 · 7 DETIK</span></div>
+      <div class="example-grid">
+        <div><video controls playsinline muted preload="none" poster="01-harga.jpg" src="01-harga.mp4"></video><a href="01-harga.mp4" download>01 · Harga ↓</a></div>
+        <div><video controls playsinline muted preload="none" poster="02-waktu.jpg" src="02-waktu.mp4"></video><a href="02-waktu.mp4" download>02 · Waktu ↓</a></div>
+        <div><video controls playsinline muted preload="none" poster="03-rasa.jpg" src="03-rasa.mp4"></video><a href="03-rasa.mp4" download>03 · Rasa ↓</a></div>
+      </div>
+    </section>
+  </main>
+  <footer>Promo Motion Kit · Zaffir. Contoh kedai dan foto produk dibuat untuk demo.</footer>
+</body>
+</html>
